@@ -23,7 +23,33 @@ body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 img{border-radius:10px}
 @keyframes riseIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
 .hero>*{animation:riseIn .9s ease both}
-</style></head>
+</style>
+<style>
+/* Tema claro elegante 2026-12-13 */
+:root{--bg:#faf6ef;--panel:#ffffff;--text:#2e2530;--muted:#7a6a5e;--gold:#b98a4e;--line:#e6d7c3}
+body{background:var(--bg);color:var(--text)}
+p{color:#4c4136}
+.top{background:rgba(250,246,239,.92)}
+.brand{color:#2e2530}
+.nav a{color:#5a4c40}
+.panel{background:#ffffff;border-color:var(--line);box-shadow:0 10px 26px rgba(120,90,40,.10)}
+.service-card{background:#ffffff;border-color:var(--line)}
+.service-card p{color:#4c4136}
+.service-card h3,.panel h3{color:#a87c3f}
+.section h2{color:#a87c3f}
+.hero h1{background:linear-gradient(120deg,#fff6e3 0%,#f0d5a0 50%,#e5bd96 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;text-shadow:0 2px 18px rgba(60,35,5,.35)}
+.eyebrow{color:#a87c3f}
+.btn{border-color:#c8a97e;color:#5a4632}
+.btn:hover{background:#b98a4e;color:#fff}
+.btn.primary{background:linear-gradient(120deg,#d9b078,#c49a58);color:#fff;border-color:#c49a58;box-shadow:0 6px 18px rgba(150,110,50,.25)}
+.btn.primary:hover{background:linear-gradient(120deg,#e3c08a,#cda763);color:#fff}
+.contact{background:linear-gradient(145deg,#fffdf8,#f6ecdc);border-color:var(--line)}
+footer{color:var(--muted)}
+.note{color:#8a7968}
+.small{color:var(--muted)}
+.language{color:#5a4632;border-color:#c8a97e;background:transparent}
+</style>
+</head>
 <body><header class="top"><a class="brand" href="index.html">Thaniaxsiempre</a><nav class="nav" aria-label="Main navigation"><a href="index.html"><span class="lang-es">Inicio</span><span class="lang-en">Home</span></a><button class="language" id="lang" type="button" aria-label="Switch language">English</button></nav></header>
 <main><section class="section"><div class="narrow">
 <div class="lang-es"><p class="eyebrow">Servicios</p><h2 style="font-size:clamp(35px,5vw,56px);font-weight:400;line-height:1.12;margin:12px 0 25px;color:var(--gold)">Todos mis servicios</h2>
