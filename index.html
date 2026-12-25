@@ -86,13 +86,12 @@ footer{color:var(--muted)}
 <section class="section center" id="redes"><div class="eyebrow lang-es">Encuéntrame</div><div class="eyebrow lang-en">Stay connected</div><h2 class="lang-es">Mis redes sociales</h2><h2 class="lang-en">Social media</h2><div class="buttons"><a class="btn" href="https://www.tiktok.com/@thaniaxsiempre8" target="_blank" rel="noopener noreferrer">TikTok ↗</a><a class="btn" href="https://www.instagram.com/thaniaxsiempre/" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a class="btn" href="https://www.facebook.com/share/1VpVF2bYtD/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">Facebook ↗</a><a class="btn" href="https://www.youtube.com/@thaniaxsiempre" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></section>
 <section class="section center" id="contacto"><div class="contact"><div class="eyebrow lang-es">Conversemos</div><div class="eyebrow lang-en">Get in touch</div><h2 class="lang-es">Contacto</h2><h2 class="lang-en">Contact</h2><p class="lang-es">Para colaboraciones musicales, consultas o información sobre mis servicios.</p><p class="lang-en">For music collaborations, inquiries, or information about my services.</p><div class="buttons"><a class="btn primary" href="mailto:thaniaxsiempre8@gmail.com">thaniaxsiempre8@gmail.com ↗</a></div></div></section></main><footer>© <span id="year">2026</span> Thaniaxsiempre · <span class="lang-es">Artista independiente · Todos los derechos reservados</span><span class="lang-en">Independent artist · All rights reserved</span></footer><script>const b=document.getElementById('lang');b.addEventListener('click',()=>{const next=document.documentElement.lang==='es'?'en':'es';document.documentElement.lang=next;b.textContent=next==='es'?'English':'Español';b.setAttribute('aria-label',next==='es'?'Switch to English':'Cambiar a español')});document.getElementById('year').textContent=new Date().getFullYear();</script><script>
 document.querySelectorAll('.testi p').forEach(function(p){
-  var txt=p.textContent;
-  var m=txt.match(/[.!?…]+[\u00BB\u201D"']?(?=\s|$)/);
+  var txt=p.textContent.replace(/^\s+/,'');
+  var m=txt.match(/^(\S+(?:\s+\S+){2})([\s\S]*)$/);
   if(!m) return;
-  var cut=m.index+m[0].length;
-  var rest=txt.slice(cut);
-  if(rest.trim().length<40) return;
-  p.textContent=txt.slice(0,cut);
+  var rest=m[2];
+  if(rest.trim().split(/\s+/).length<3) return;
+  p.textContent=m[1];
   var s=document.createElement('span'); s.className='tmore-txt'; s.textContent=rest; p.appendChild(s);
   var en=p.classList.contains('lang-en');
   var b=document.createElement('button'); b.type='button';
